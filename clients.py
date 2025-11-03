@@ -1,0 +1,1 @@
+print("Use FASTMCP to create client side!")
